@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T02:40:50.559Z",
+    "generated_at": "2026-11-30T13:27:18.938Z",
     "snapshot_scope": "Tot 2026 · PSCP · CTTI + SEM + TMB/FMB + resta",
-    "items": 12699,
+    "items": 12698,
     "sources": [
       "PSCP publicacions",
       "PSCP execució",
@@ -17504,6 +17504,537 @@
         "title": "Sense títol",
         "amount": null,
         "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json/300915943"
+      },
+      "incumbent": null
+    },
+    {
+      "title": "Subministrament de veles, aparell i cabulleria de l'embarcació Charisma.",
+      "organ": "Fundació Barcelona Capital Nàutica, AC 24",
+      "scope": "Entitats de l'administració local",
+      "expedient": "087/FBCN-F260325",
+      "cpv": "39522400-1",
+      "amount": 5964577,
+      "date": "2026-11-29T22:30:00.000",
+      "status": "licitacio",
+      "url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/6e4ccacd-3aca-4362-8edd-6c914da0313e/300954375"
+      },
+      "follow_url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/6e4ccacd-3aca-4362-8edd-6c914da0313e/300954375"
+      },
+      "priority": "Seguiment",
+      "tags": [
+        "licitacio"
+      ],
+      "alerts": {
+        "count": 1,
+        "latest_short": "Licitació oberta",
+        "recent_short": [
+          "Licitació oberta"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/6e4ccacd-3aca-4362-8edd-6c914da0313e/300954375"
+        }
+      },
+      "signals": {
+        "count": 0,
+        "labels": [],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/6e4ccacd-3aca-4362-8edd-6c914da0313e/300954375"
+        }
+      },
+      "programmed": {
+        "matched": false
+      },
+      "incumbent": null
+    },
+    {
+      "title": "Execució de les obres incloses en la memòria tècnica valorada per la millora de la llera del riu Gaià.",
+      "organ": "Ajuntament del Catllar",
+      "scope": "Entitats de l'administració local",
+      "expedient": "3421/2026",
+      "cpv": "45112000-5||45111100-9||45232451-8||45340000-2||45233200-1||34928200-0||45232400-6||44130000-0||71421000-5",
+      "amount": 5826493,
+      "date": "2026-11-29T21:40:00.000",
+      "status": "licitacio",
+      "url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/a221ce3f-a421-4040-8c3d-9742927ef96d/300954675"
+      },
+      "follow_url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/a221ce3f-a421-4040-8c3d-9742927ef96d/300954675"
+      },
+      "priority": "Seguiment",
+      "tags": [
+        "licitacio"
+      ],
+      "alerts": {
+        "count": 1,
+        "latest_short": "Licitació oberta",
+        "recent_short": [
+          "Licitació oberta"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/a221ce3f-a421-4040-8c3d-9742927ef96d/300954675"
+        }
+      },
+      "signals": {
+        "count": 0,
+        "labels": [],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/a221ce3f-a421-4040-8c3d-9742927ef96d/300954675"
+        }
+      },
+      "programmed": {
+        "matched": false
+      },
+      "incumbent": null
+    },
+    {
+      "title": "L’objecte del contracte és la prestació del subministrament d’una caseta del Pare Noel, junt amb els personatges que li donen contingut per acollir visites de nens i nenes de la ciutat. Els personatges imprescindibles per completar el servei son el pare noel i 2 elfs com a mínim. Es valorarà positivament la presència de més elements i personatges.  El contracte també inclou elements de dinamització de l’espai com bola de Nadal gegant, arbre dels desitjos, selfi 3d ect. Es valorarà la quantitat i la qualitat d’aquests elements. El servei es prestarà entre el 18 i el 23 de desembre en horari de matí i tarda que s’acordaran amb l’ajuntament una vegada atorgat el contracte.",
+      "organ": "Ajuntament de Castelldefels",
+      "scope": "Entitats de l'administració local",
+      "expedient": "COME_2026/25767",
+      "cpv": "92312000-1",
+      "amount": 10000,
+      "date": "2026-11-29T20:36:00.000",
+      "status": "previ",
+      "url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/56eddc26-f412-4c2b-91d9-969c20b2d9be/300954671"
+      },
+      "follow_url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/56eddc26-f412-4c2b-91d9-969c20b2d9be/300954671"
+      },
+      "priority": "Seguiment",
+      "tags": [
+        "previ"
+      ],
+      "alerts": {
+        "count": 1,
+        "latest_short": "Anunci previ",
+        "recent_short": [
+          "Anunci previ"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/56eddc26-f412-4c2b-91d9-969c20b2d9be/300954671"
+        }
+      },
+      "signals": {
+        "count": 1,
+        "labels": [
+          "Anunci previ"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/56eddc26-f412-4c2b-91d9-969c20b2d9be/300954671"
+        }
+      },
+      "programmed": {
+        "matched": false
+      },
+      "incumbent": null
+    },
+    {
+      "title": "Contractació de l'execució de les obres incloses en el projecte tècnic per la substititució de la coberta de fibrociment del magatzem municipal.",
+      "organ": "Ajuntament del Catllar",
+      "scope": "Entitats de l'administració local",
+      "expedient": "3260/2026",
+      "cpv": "45261900-3",
+      "amount": 788127,
+      "date": "2026-11-29T20:20:00.000",
+      "status": "licitacio",
+      "url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/474b98c9-fb99-4247-9b25-184ec1ba69db/300954665"
+      },
+      "follow_url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/474b98c9-fb99-4247-9b25-184ec1ba69db/300954665"
+      },
+      "priority": "Seguiment",
+      "tags": [
+        "licitacio"
+      ],
+      "alerts": {
+        "count": 1,
+        "latest_short": "Licitació oberta",
+        "recent_short": [
+          "Licitació oberta"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/474b98c9-fb99-4247-9b25-184ec1ba69db/300954665"
+        }
+      },
+      "signals": {
+        "count": 0,
+        "labels": [],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/474b98c9-fb99-4247-9b25-184ec1ba69db/300954665"
+        }
+      },
+      "programmed": {
+        "matched": true,
+        "title": "Substitució de coberta de fibrociment",
+        "amount": null,
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/474b98c9-fb99-4247-9b25-184ec1ba69db/300954665"
+        }
+      },
+      "incumbent": null
+    },
+    {
+      "title": "L'objecte del contracte és el subministrament del programari i maquinari d’accés a les instal·lacions esportives de l’Ajuntament de Mollerussa i del seu manteniment.",
+      "organ": "Ajuntament de Mollerussa",
+      "scope": "Entitats de l'administració local",
+      "expedient": "1403-217-2024.v2",
+      "cpv": "50312000-5||50323000-5",
+      "amount": 21300,
+      "date": "2026-11-29T20:00:00.000",
+      "status": "licitacio",
+      "url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/e8620849-3f50-42af-a284-02f8ad3c728e/300954669"
+      },
+      "follow_url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/e8620849-3f50-42af-a284-02f8ad3c728e/300954669"
+      },
+      "priority": "Seguiment",
+      "tags": [
+        "licitacio"
+      ],
+      "alerts": {
+        "count": 1,
+        "latest_short": "Licitació oberta",
+        "recent_short": [
+          "Licitació oberta"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e8620849-3f50-42af-a284-02f8ad3c728e/300954669"
+        }
+      },
+      "signals": {
+        "count": 0,
+        "labels": [],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e8620849-3f50-42af-a284-02f8ad3c728e/300954669"
+        }
+      },
+      "programmed": {
+        "matched": true,
+        "title": "Manteniment instal·lacions Illa A",
+        "amount": null,
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e8620849-3f50-42af-a284-02f8ad3c728e/300954669"
+        }
+      },
+      "incumbent": null
+    },
+    {
+      "title": "•\tElements de gegants de dinamització nadalenca,  junts en moviment per tal d’abastir 1:30h de moviment tipus rua. Aquests elements poden ser: tot tipus d’inflables gegants amb llum, fades, elfs i similars amb elements de llum o qualsevol element similar, original i en moviment. Aquests elements s’inclouran dins d’una rua de petit format (no es una cavalcada de Reis) amb altres elements aportants per l’ajuntament i l’associació CEC com majorets, patinadores, un vehicle amb el Pare Noel i alguns personatges Disney",
+      "organ": "Ajuntament de Castelldefels",
+      "scope": "Entitats de l'administració local",
+      "expedient": "COME_2026/25790",
+      "cpv": "92000000-1",
+      "amount": 10000,
+      "date": "2026-11-29T19:32:00.000",
+      "status": "previ",
+      "url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/eeaaa798-75d3-4846-a5ab-78def1e5208e/300954666"
+      },
+      "follow_url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/eeaaa798-75d3-4846-a5ab-78def1e5208e/300954666"
+      },
+      "priority": "Seguiment",
+      "tags": [
+        "previ"
+      ],
+      "alerts": {
+        "count": 1,
+        "latest_short": "Anunci previ",
+        "recent_short": [
+          "Anunci previ"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/eeaaa798-75d3-4846-a5ab-78def1e5208e/300954666"
+        }
+      },
+      "signals": {
+        "count": 1,
+        "labels": [
+          "Anunci previ"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/eeaaa798-75d3-4846-a5ab-78def1e5208e/300954666"
+        }
+      },
+      "programmed": {
+        "matched": true,
+        "title": "Subministrament reactius de petit format",
+        "amount": null,
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/eeaaa798-75d3-4846-a5ab-78def1e5208e/300954666"
+        }
+      },
+      "incumbent": null
+    },
+    {
+      "title": "És objecte del present Plec el contracte de prestació del servei de realització dels treballs de control de plagues, aus salvatges urbanes i legionel·la, als espais públics del municipi de Roda de Ter, que es detallen en els plecs de prescripcions tècniques.",
+      "organ": "Ajuntament de Roda de Ter",
+      "scope": "Entitats de l'administració local",
+      "expedient": "X2026002997",
+      "cpv": "90921000-9",
+      "amount": 723149,
+      "date": "2026-11-29T19:10:00.000",
+      "status": "licitacio",
+      "url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/5271f085-5e9a-4535-8d7c-f2af2809fa2f/300947359"
+      },
+      "follow_url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/5271f085-5e9a-4535-8d7c-f2af2809fa2f/300947359"
+      },
+      "priority": "Seguiment",
+      "tags": [
+        "licitacio"
+      ],
+      "alerts": {
+        "count": 3,
+        "latest_short": "Licitació oberta",
+        "recent_short": [
+          "Licitació oberta"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/5271f085-5e9a-4535-8d7c-f2af2809fa2f/300947359"
+        }
+      },
+      "signals": {
+        "count": 0,
+        "labels": [],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/5271f085-5e9a-4535-8d7c-f2af2809fa2f/300947359"
+        }
+      },
+      "programmed": {
+        "matched": true,
+        "title": "Control de plagues i netejes tècniques",
+        "amount": null,
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/5271f085-5e9a-4535-8d7c-f2af2809fa2f/300947359"
+        }
+      },
+      "incumbent": null
+    },
+    {
+      "title": "La contractació proposada té per finalitat mantenir l’oferta municipal d’educació artística no reglada per a infants, joves i persones adultes, amb activitats de ceràmica, pintura, dibuix, arts plàstiques, restauració artística i altres tallers afins acordats anualment per l’Ajuntament. La prestació comprèn la preparació pedagògica, la docència presencial, el seguiment de l’alumnat, la coordinació tècnica i el subministrament dels consumibles necessaris per a les activitats efectivament encarregades.",
+      "organ": "Ajuntament de Riba-roja d'Ebre",
+      "scope": "Entitats de l'administració local",
+      "expedient": "2026/1311",
+      "cpv": "80400000-8",
+      "amount": 9207168,
+      "date": "2026-11-29T18:40:00.000",
+      "status": "licitacio",
+      "url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/9151f89e-7fe2-4279-ae3a-22ba2833ee02/300954660"
+      },
+      "follow_url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/9151f89e-7fe2-4279-ae3a-22ba2833ee02/300954660"
+      },
+      "priority": "Seguiment",
+      "tags": [
+        "licitacio"
+      ],
+      "alerts": {
+        "count": 1,
+        "latest_short": "Licitació oberta",
+        "recent_short": [
+          "Licitació oberta"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/9151f89e-7fe2-4279-ae3a-22ba2833ee02/300954660"
+        }
+      },
+      "signals": {
+        "count": 0,
+        "labels": [],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/9151f89e-7fe2-4279-ae3a-22ba2833ee02/300954660"
+        }
+      },
+      "programmed": {
+        "matched": true,
+        "title": "Contractació artística",
+        "amount": null,
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/9151f89e-7fe2-4279-ae3a-22ba2833ee02/300954660"
+        }
+      },
+      "incumbent": null
+    },
+    {
+      "title": "Producció i execució de les festes de Cap d’Any als equipaments municipals Pavelló Municipal d’Esports, al gimnàs de l’escola Ernest Lluch i al Gimnàs Municipal.",
+      "organ": "Ajuntament d'Abrera",
+      "scope": "Entitats de l'administració local",
+      "expedient": "6881/2026",
+      "cpv": "79954000-6",
+      "amount": 8700,
+      "date": "2026-11-29T15:44:00.000",
+      "status": "licitacio",
+      "url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/d2e4fdbf-fd3a-40db-a917-383be32b1832/300949747"
+      },
+      "follow_url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/d2e4fdbf-fd3a-40db-a917-383be32b1832/300949747"
+      },
+      "priority": "Seguiment",
+      "tags": [
+        "licitacio"
+      ],
+      "alerts": {
+        "count": 2,
+        "latest_short": "Licitació oberta",
+        "recent_short": [
+          "Licitació oberta"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/d2e4fdbf-fd3a-40db-a917-383be32b1832/300949747"
+        }
+      },
+      "signals": {
+        "count": 0,
+        "labels": [],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/d2e4fdbf-fd3a-40db-a917-383be32b1832/300949747"
+        }
+      },
+      "programmed": {
+        "matched": false
+      },
+      "incumbent": null
+    },
+    {
+      "title": "És objecte d’aquest contracte les obres contemplades a la Fase 1 del Projecte bàsic i executiu per l’adequació d’un solar per a la implantació d’una àrea de descans per autocaravanes, aprovat inicialment per acord de la Junta de Govern Local en sessió de data 8 de setembre de 2026, publicat al tauler d’edictes, al Butlletí Oficial de la Província de Barcelona i en el Diari Oficial de la Generalitat de Catalunya de data 29 i 30 de setembre de 2026, respectivament, aprovat definitivament per publicació de data 20 de novembre de 2026 al tauler d’edictes, al Butlletí Oficial de la Província de Barcelona i en el Diari Oficial de la Generalitat de Catalunya.",
+      "organ": "Ajuntament de Roda de Ter",
+      "scope": "Entitats de l'administració local",
+      "expedient": "X2026002437",
+      "cpv": "45223300-9",
+      "amount": 7110788,
+      "date": "2026-11-29T14:00:00.000",
+      "status": "licitacio",
+      "url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/a6957271-0274-43d3-b367-70717d45f799/300947286"
+      },
+      "follow_url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/a6957271-0274-43d3-b367-70717d45f799/300947286"
+      },
+      "priority": "Seguiment",
+      "tags": [
+        "licitacio"
+      ],
+      "alerts": {
+        "count": 1,
+        "latest_short": "Licitació oberta",
+        "recent_short": [
+          "Licitació oberta"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/a6957271-0274-43d3-b367-70717d45f799/300947286"
+        }
+      },
+      "signals": {
+        "count": 0,
+        "labels": [],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/a6957271-0274-43d3-b367-70717d45f799/300947286"
+        }
+      },
+      "programmed": {
+        "matched": true,
+        "title": "Obres de la fase 2 de l'àrea de farmàcia",
+        "amount": null,
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/a6957271-0274-43d3-b367-70717d45f799/300947286"
+        }
+      },
+      "incumbent": null
+    },
+    {
+      "title": "Subministrament, configuració i posada en funcionament de dos routers Firewall Next-Generation (NGFW) Fortinet FortiGate 121G en arquitectura d'Alta Disponibilitat (HA Active-Passive) i support Hardware plus 3 Year FortiCare Premium i FortiGuard Unified Threat Protection (UTP) per a la renovació del nucli de xarxa corporatiu per a 3 anys.",
+      "organ": "Institut Municipal d'Ocupació Salvador Seguí",
+      "scope": "Entitats de l'administració local",
+      "expedient": "2026.241.0.7104",
+      "cpv": "32422000-7",
+      "amount": 23000,
+      "date": "2026-11-29T09:30:00.000",
+      "status": "licitacio",
+      "url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/c12295ca-806e-45d0-a929-d597ab3006c4/300954560"
+      },
+      "follow_url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/c12295ca-806e-45d0-a929-d597ab3006c4/300954560"
+      },
+      "priority": "Seguiment",
+      "tags": [
+        "licitacio"
+      ],
+      "alerts": {
+        "count": 1,
+        "latest_short": "Licitació oberta",
+        "recent_short": [
+          "Licitació oberta"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/c12295ca-806e-45d0-a929-d597ab3006c4/300954560"
+        }
+      },
+      "signals": {
+        "count": 0,
+        "labels": [],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/c12295ca-806e-45d0-a929-d597ab3006c4/300954560"
+        }
+      },
+      "programmed": {
+        "matched": true,
+        "title": "Serveis de suport Ms unified Support",
+        "amount": null,
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/c12295ca-806e-45d0-a929-d597ab3006c4/300954560"
+        }
+      },
+      "incumbent": null
+    },
+    {
+      "title": "La intervenció comprèn la reparació puntual dels murs del camí existent, la formació d’un nou accés al monument, l’adequació d’un espai de mirador i estada, i la consolidació dels murs i la renovació del paviment interior del colomer.",
+      "organ": "Entitat Municipal Descentralitzada de Bescaran",
+      "scope": "Entitats de l'administració local",
+      "expedient": "23/2026",
+      "cpv": "45212350-4",
+      "amount": 662626,
+      "date": "2026-11-29T00:20:00.000",
+      "status": "licitacio",
+      "url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/11a2ea3d-a0d6-4fa2-9d22-45a47a173adc/300954591"
+      },
+      "follow_url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/11a2ea3d-a0d6-4fa2-9d22-45a47a173adc/300954591"
+      },
+      "priority": "Seguiment",
+      "tags": [
+        "licitacio"
+      ],
+      "alerts": {
+        "count": 2,
+        "latest_short": "Licitació oberta",
+        "recent_short": [
+          "Licitació oberta"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/11a2ea3d-a0d6-4fa2-9d22-45a47a173adc/300954591"
+        }
+      },
+      "signals": {
+        "count": 0,
+        "labels": [],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/11a2ea3d-a0d6-4fa2-9d22-45a47a173adc/300954591"
+        }
+      },
+      "programmed": {
+        "matched": false
       },
       "incumbent": null
     },
@@ -56609,98 +57140,6 @@
       "incumbent": null
     },
     {
-      "title": "Subministrament, instal·lació i posada en funcionament d'un equip autoclau d'esterilització a vapor destinat a la Fundació Hospital Clínic Veterinari MP, que inclogui el subministrament de tots els elements necessaris per al seu correcte funcionament, el servei de manteniment de l'equip, la formació del personal usuari, les proves de validació, la documentació tècnica i la garantia de l'equip, amb la finalitat d'assegurar l'esterilització i la traçabilitat del material sanitari utilitzat en l'activitat assistencial de l’Hospital Clínic Veterinari.",
-      "organ": "Fundació Hospital Clínic Veterinari MP",
-      "scope": "Universitats",
-      "expedient": "3/2026",
-      "cpv": "33191100-6",
-      "amount": 59988,
-      "date": "2026-11-20T18:00:00.000",
-      "status": "licitacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/d45e6bd8-9c88-4ae3-8f38-bf23745172f3/300941943"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/d45e6bd8-9c88-4ae3-8f38-bf23745172f3/300941943"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "licitacio"
-      ],
-      "alerts": {
-        "count": 1,
-        "latest_short": "Licitació oberta",
-        "recent_short": [
-          "Licitació oberta"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/d45e6bd8-9c88-4ae3-8f38-bf23745172f3/300941943"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/d45e6bd8-9c88-4ae3-8f38-bf23745172f3/300941943"
-        }
-      },
-      "programmed": {
-        "matched": true,
-        "title": "Personal de manteniment instal.alcions",
-        "amount": null,
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/d45e6bd8-9c88-4ae3-8f38-bf23745172f3/300941943"
-        }
-      },
-      "incumbent": null
-    },
-    {
-      "title": "Servei de recollida i gestió (tractament) dels residus generats a les instal·lacions de la deixalleria gestionada per Calafell Empresa Municipal de Serveis, S.A. (CEMSSA), al municipi de Calafell, amb motiu de la seva posada en marxa prevista per al quart trimestre de l’any 2026.",
-      "organ": "CALAFELL EMPRESA MUNICIPAL DE SERVEIS, SA",
-      "scope": "Entitats de l'administració local",
-      "expedient": "42/2026-OSA",
-      "cpv": "90510000-5",
-      "amount": 4250,
-      "date": "2026-11-20T16:30:00.000",
-      "status": "licitacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/e51eaf4e-ae4b-466a-bf14-0880056dd569/300945623"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/e51eaf4e-ae4b-466a-bf14-0880056dd569/300945623"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "licitacio"
-      ],
-      "alerts": {
-        "count": 3,
-        "latest_short": "Licitació oberta",
-        "recent_short": [
-          "Licitació oberta"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e51eaf4e-ae4b-466a-bf14-0880056dd569/300945623"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e51eaf4e-ae4b-466a-bf14-0880056dd569/300945623"
-        }
-      },
-      "programmed": {
-        "matched": true,
-        "title": "Servei de gestió dels residus generats a l'IJC",
-        "amount": null,
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e51eaf4e-ae4b-466a-bf14-0880056dd569/300945623"
-        }
-      },
-      "incumbent": null
-    },
-    {
       "title": "La intervenció té com a objectiu principal aprofundir en el coneixement de l’evolució històrica i arquitectònica del castell de Brunyola, a partir de la combinació de tres línies de treball complementàries: l’estudi arqueològic dels paraments conservats, la prospecció geofísica de les zones 4 i 5 del recinte i l’excavació arqueològica de la torre nord-oest, zona 7. Aquesta actuació es planteja com una primera fase de diagnosi arqueològica, orientada a extreure, estudiar i sistematitzar el màxim d’informació possible abans de plantejar una intervenció arqueològica més extensiva a les zones 4 i 5. Aquests sectors es consideren especialment susceptibles de conservar restes arqueològiques i, alhora, permeten plantejar futures actuacions sense alterar de manera significativa l’activitat ordinària de l’Ajuntament.",
       "organ": "Ajuntament de Brunyola i Sant Martí Sapresa",
       "scope": "Entitats de l'administració local",
@@ -56747,47 +57186,6 @@
       "incumbent": null
     },
     {
-      "title": "L’objecte de la present contractació és el subministrament d’una cinta transportadora d’estella de fusta, nervada i mòbil, de deu metres de llarg i mig metre d’amplada i amb una potència de motor elèctric de ≥ 2,2 kW per a la mobilització de la fracció d’estella que produeix la garbelladora de tipus trommel, model L3000 MINI de la marca Pezzolato, del centre logístic del Servei comarcal de biomassa forestal i dipositar-la en piles per al seu correcte emmagatzematge i assecat.",
-      "organ": "Consell Comarcal del Vallès Occidental",
-      "scope": "Entitats de l'administració local",
-      "expedient": "3325/2026",
-      "cpv": "43411000-7",
-      "amount": 11580,
-      "date": "2026-11-20T16:04:00.000",
-      "status": "licitacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/cfa5202c-c688-460f-90e4-0cca9f0f0883/300942853"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/cfa5202c-c688-460f-90e4-0cca9f0f0883/300942853"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "licitacio"
-      ],
-      "alerts": {
-        "count": 1,
-        "latest_short": "Licitació oberta",
-        "recent_short": [
-          "Licitació oberta"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/cfa5202c-c688-460f-90e4-0cca9f0f0883/300942853"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/cfa5202c-c688-460f-90e4-0cca9f0f0883/300942853"
-        }
-      },
-      "programmed": {
-        "matched": false
-      },
-      "incumbent": null
-    },
-    {
       "title": "Contractació menor per el suport tècnic i d'acompanyament al Dpment de Cooperació de l'Ajuntament de l'Hospitalet",
       "organ": "Ajuntament de l'Hospitalet de Llobregat",
       "scope": "Entitats de l'administració local",
@@ -56829,52 +57227,6 @@
         "amount": null,
         "url": {
           "url": "https://contractaciopublica.cat/ca/detall-publicacio/4ab20d01-970c-4cc4-aaff-16e0c0292400/300946808"
-        }
-      },
-      "incumbent": null
-    },
-    {
-      "title": "El contracte inclou el servei de coordinació i distribució de vestuari temàtic, complements i accessoris necessaris pel desenvolupament de les activitats següents: 1. Campament del Carter Reial Vestuari temàtic per als participants els dies 2, 3 i 4 de gener.. Aproximadament 30 figurants. Subministrament dels complements i accessoris necessaris per a la caracterització dels personatges i l'ambientació de l'activitat. Gestió logística del lliurament, distribució i recollida del material. Coordinació del vestuari i suport organitzatiu per garantir el correcte desenvolupament de l'activitat. 2. Cavalcada de Reis d'Orient del matí Vestuari per als figurants i participants en l'acte de rebuda de Ses Majestats els Reis d'Orient a la platja de Castelldefels, el dia 5 de gener de 2027. Aproximadament 30.participants. Subministrament dels complements i elements de caracterització necessaris. Gestió logística de distribució, control i recollida del vestuari. Suport operatiu i coordinació del vestuari durant el desenvolupament de l'acte.  3. Cavalcada de Reis d'Orient de la tarda Vestuari per als participants en la cavalcada de la tarda del dia 5 de gener de 2027. Aproximadament 40 participants. Subministrament dels accessoris i elements de caracterització dels diferents personatges. Servei logístic integral de preparació, lliurament, distribució i recollida dels materials. Coordinació operativa del vestuari vinculada al desenvolupament de la cavalcada.",
-      "organ": "Ajuntament de Castelldefels",
-      "scope": "Entitats de l'administració local",
-      "expedient": "CUL 2026/25258",
-      "cpv": "92000000-1",
-      "amount": 12250,
-      "date": "2026-11-20T15:38:00.000",
-      "status": "licitacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/d210a342-1d2d-4bad-9fbe-f4d5a8ad15b8/300946086"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/d210a342-1d2d-4bad-9fbe-f4d5a8ad15b8/300946086"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "licitacio"
-      ],
-      "alerts": {
-        "count": 1,
-        "latest_short": "Licitació oberta",
-        "recent_short": [
-          "Licitació oberta"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/d210a342-1d2d-4bad-9fbe-f4d5a8ad15b8/300946086"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/d210a342-1d2d-4bad-9fbe-f4d5a8ad15b8/300946086"
-        }
-      },
-      "programmed": {
-        "matched": true,
-        "title": "Servei de gestió del material audiovisual",
-        "amount": null,
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/d210a342-1d2d-4bad-9fbe-f4d5a8ad15b8/300946086"
         }
       },
       "incumbent": null
@@ -57141,52 +57493,6 @@
       "incumbent": null
     },
     {
-      "title": "Servei de manteniment de la senyalització horitzontal de la via pública al terme municipal de Castell d’Aro, Platja d’Aro i s’Agaró",
-      "organ": "Ajuntament de Castell-Platja d'Aro",
-      "scope": "Entitats de l'administració local",
-      "expedient": "GENE2026008314/X2026008433",
-      "cpv": "50230000-6",
-      "amount": 16528928,
-      "date": "2026-11-20T14:46:00.000",
-      "status": "licitacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/d9d7a68b-d6d5-483e-ad0f-b68de20ebab7/300945984"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/d9d7a68b-d6d5-483e-ad0f-b68de20ebab7/300945984"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "licitacio"
-      ],
-      "alerts": {
-        "count": 1,
-        "latest_short": "Licitació oberta",
-        "recent_short": [
-          "Licitació oberta"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/d9d7a68b-d6d5-483e-ad0f-b68de20ebab7/300945984"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/d9d7a68b-d6d5-483e-ad0f-b68de20ebab7/300945984"
-        }
-      },
-      "programmed": {
-        "matched": true,
-        "title": "MANTENIMENT VIA PLATJA DE VIES PLA DE VILANOVETA",
-        "amount": null,
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/d9d7a68b-d6d5-483e-ad0f-b68de20ebab7/300945984"
-        }
-      },
-      "incumbent": null
-    },
-    {
       "title": "Obres d’enderroc i adequació de l’aparcament BSM de la Vall d’Hebron i de les afectacions a TMB al districte d’Horta Guinardó, Barcelona.",
       "organ": "Barcelona d'Infraestructures Municipals SA",
       "scope": "Entitats de l'administració local",
@@ -57229,47 +57535,6 @@
         "url": {
           "url": "https://contractaciopublica.cat/ca/detall-publicacio/80674967-f1f6-4aaf-a0d0-7b5735b86df1/300946013"
         }
-      },
-      "incumbent": null
-    },
-    {
-      "title": "Subministrament d'equipaments audiovisuals i de videoconferència destinats a les sales de reunions i altres espais corporatius de la Diputació de Lleida, així com de tòtems interactius i dels accessoris i perifèrics necessaris per al seu funcionament.",
-      "organ": "Diputació de Lleida",
-      "scope": "Entitats de l'administració local",
-      "expedient": "2026/162-6548",
-      "cpv": "32232000-8",
-      "amount": 5983669,
-      "date": "2026-11-20T14:38:00.000",
-      "status": "licitacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/d081a51f-2f10-4e06-9b14-d24c16b263a8/300922355"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/d081a51f-2f10-4e06-9b14-d24c16b263a8/300922355"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "licitacio"
-      ],
-      "alerts": {
-        "count": 1,
-        "latest_short": "Licitació oberta",
-        "recent_short": [
-          "Licitació oberta"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/d081a51f-2f10-4e06-9b14-d24c16b263a8/300922355"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/d081a51f-2f10-4e06-9b14-d24c16b263a8/300922355"
-        }
-      },
-      "programmed": {
-        "matched": false
       },
       "incumbent": null
     },
@@ -57361,47 +57626,6 @@
       "incumbent": null
     },
     {
-      "title": "Dinamització musical dels Balls sènior els caps de setmana durant tot l’any, com un espai d’envelliment actiu i saludable que promou la participació de les persones grans de Vallirana a l’hora que fan exercici, socialitzen, es diverteixen i treballen la memòria. Es una acció prevista dins del Pla d’envelliment actiu i saludable de les persones grans de Vallirana.",
-      "organ": "Ajuntament de Vallirana",
-      "scope": "Entitats de l'administració local",
-      "expedient": "5697/2026",
-      "cpv": "79952000-2",
-      "amount": 49200,
-      "date": "2026-11-20T14:10:00.000",
-      "status": "licitacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/e1988572-1fb3-4f8e-ae60-f4e837136348/300944217"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/e1988572-1fb3-4f8e-ae60-f4e837136348/300944217"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "licitacio"
-      ],
-      "alerts": {
-        "count": 1,
-        "latest_short": "Licitació oberta",
-        "recent_short": [
-          "Licitació oberta"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e1988572-1fb3-4f8e-ae60-f4e837136348/300944217"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e1988572-1fb3-4f8e-ae60-f4e837136348/300944217"
-        }
-      },
-      "programmed": {
-        "matched": false
-      },
-      "incumbent": null
-    },
-    {
       "title": "1.650 tanques baixes rectes de 1,80 m. Transport i distribució en diferents punts de la ciutat, segons marqui l’organització. El material s’ha de subministrar els dies previs a la cavalcada del dia 5 de gener de 2027",
       "organ": "Ajuntament de Castelldefels",
       "scope": "Entitats de l'administració local",
@@ -57443,52 +57667,6 @@
         "amount": null,
         "url": {
           "url": "https://contractaciopublica.cat/ca/detall-publicacio/aaced281-0f84-4f6c-947c-b641316302ff/300945872"
-        }
-      },
-      "incumbent": null
-    },
-    {
-      "title": "Contracte de servei d'atenció a adolescents i joves, VIP, vine i parlem!",
-      "organ": "Ajuntament de Sant Feliu de Llobregat",
-      "scope": "Entitats de l'administració local",
-      "expedient": "G4882026000414",
-      "cpv": "85000000-9",
-      "amount": 1499998,
-      "date": "2026-11-20T14:08:00.000",
-      "status": "adjudicacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/de19429b-bf5b-42b5-b1fc-59cd2136a316/300931695"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/de19429b-bf5b-42b5-b1fc-59cd2136a316/300931695"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "adjudicacio"
-      ],
-      "alerts": {
-        "count": 1,
-        "latest_short": "Adjudicació publicada",
-        "recent_short": [
-          "Adjudicació publicada"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/de19429b-bf5b-42b5-b1fc-59cd2136a316/300931695"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/de19429b-bf5b-42b5-b1fc-59cd2136a316/300931695"
-        }
-      },
-      "programmed": {
-        "matched": true,
-        "title": "Prestació d’un servei d’atenció integral, en règim ambulatori, destinat a adolescents i joves en situació de vulnerabilitat en els àmbits social, sanitari, psicològic, educatiu, formatiu i especialment residencial, desvinculats del sistema de protecció i que no tenen una alternativa residencial estable.",
-        "amount": null,
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/de19429b-bf5b-42b5-b1fc-59cd2136a316/300931695"
         }
       },
       "incumbent": null
@@ -57540,47 +57718,6 @@
       "incumbent": null
     },
     {
-      "title": "L’objecte d'aquesta licitació és la realització de les obres necessàries per executar la sectorització de la xarxa d’aigua en baixa del municipi.",
-      "organ": "Ajuntament de Santa Eugènia de Berga",
-      "scope": "Entitats de l'administració local",
-      "expedient": "2026_639",
-      "cpv": "45232150-8",
-      "amount": 19992918,
-      "date": "2026-11-20T14:02:00.000",
-      "status": "licitacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/d720e641-9db6-423c-806f-a3f2aeba2322/300944370"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/d720e641-9db6-423c-806f-a3f2aeba2322/300944370"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "licitacio"
-      ],
-      "alerts": {
-        "count": 1,
-        "latest_short": "Licitació oberta",
-        "recent_short": [
-          "Licitació oberta"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/d720e641-9db6-423c-806f-a3f2aeba2322/300944370"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/d720e641-9db6-423c-806f-a3f2aeba2322/300944370"
-        }
-      },
-      "programmed": {
-        "matched": false
-      },
-      "incumbent": null
-    },
-    {
       "title": "Plec de de clàusules administratives particulars del contracte administratiu de les obres incloses en el Projecte d'obres de pavimentació i serveis a l'avinguda Alt Camp - Fase 2",
       "organ": "Ajuntament de Bràfim",
       "scope": "Entitats de l'administració local",
@@ -57622,52 +57759,6 @@
         "amount": null,
         "url": {
           "url": "https://contractaciopublica.cat/ca/detall-publicacio/af5ee798-e8e3-427c-a47a-a0e45e39e6bf/300945191"
-        }
-      },
-      "incumbent": null
-    },
-    {
-      "title": "AHC-2027-18 Servei de representació processal davant dels òrgans jurisdiccionals civil, contenciós-administratiu i penal en tot Catalunya",
-      "organ": "Agència de l'Habitatge de Catalunya",
-      "scope": "Departaments i sector públic de la Generalitat de Catalunya",
-      "expedient": "AHC-2027-18",
-      "cpv": "79112000-2",
-      "amount": 24478509,
-      "date": "2026-11-20T13:56:00.000",
-      "status": "licitacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/e2d83a9d-84e0-4a3a-9e5d-d7f73ba6899e/300945341"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/e2d83a9d-84e0-4a3a-9e5d-d7f73ba6899e/300945341"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "licitacio"
-      ],
-      "alerts": {
-        "count": 7,
-        "latest_short": "Licitació oberta",
-        "recent_short": [
-          "Licitació oberta"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e2d83a9d-84e0-4a3a-9e5d-d7f73ba6899e/300945341"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e2d83a9d-84e0-4a3a-9e5d-d7f73ba6899e/300945341"
-        }
-      },
-      "programmed": {
-        "matched": true,
-        "title": "Assessorament en contractació - contenciós administratiu",
-        "amount": null,
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e2d83a9d-84e0-4a3a-9e5d-d7f73ba6899e/300945341"
         }
       },
       "incumbent": null
@@ -58312,52 +58403,6 @@
       "incumbent": null
     },
     {
-      "title": "Bossa hores suport Inmagic WEBPUBLISHER",
-      "organ": "Ens d'Abastament d'Aigua Ter-Llobregat (ATL)",
-      "scope": "Departaments i sector públic de la Generalitat de Catalunya",
-      "expedient": "2026-0221-NSPSE",
-      "cpv": "72267000-4",
-      "amount": 32000,
-      "date": "2026-11-20T12:36:00.000",
-      "status": "formalitzacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/e50db1f0-6455-4897-9474-51df7600ca82/300945647"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/e50db1f0-6455-4897-9474-51df7600ca82/300945647"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "formalitzacio"
-      ],
-      "alerts": {
-        "count": 1,
-        "latest_short": "Contracte formalitzat",
-        "recent_short": [
-          "Contracte formalitzat"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e50db1f0-6455-4897-9474-51df7600ca82/300945647"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e50db1f0-6455-4897-9474-51df7600ca82/300945647"
-        }
-      },
-      "programmed": {
-        "matched": true,
-        "title": "Servei d'implantació d'un mòdul de producció científica i  bossa d'hores de formació i suport",
-        "amount": null,
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e50db1f0-6455-4897-9474-51df7600ca82/300945647"
-        }
-      },
-      "incumbent": null
-    },
-    {
       "title": "de contractació és el subministrament d’un vehicle nou tipus furgoneta gran de passatgers, batalla llarga i sostre alt en modalitat de rènting, amb les especificitats tècniques mínimes i obligatòries establertes al Plec de Prescripcions Tècniques (PCT), les quals tenen la consideració de requisits mínims imprescindibles. El contracte té per finalitat donar suport logístic al desplaçament dels esportistes del Centre de Tecnificació Esportiva del Parc Olímpic del Segre.",
       "organ": "Parc del Segre, SA",
       "scope": "Entitats de l'administració local",
@@ -58762,52 +58807,6 @@
       "incumbent": null
     },
     {
-      "title": "Serveis de direcció d’obra, direcció d’execució d’obra, coordinació de seguretat i salut i control de qualitat de l’habilitació de la planta tercera de l’ampliació de l’edifici IRTA-CReSA",
-      "organ": "Institut de Recerca i Tecnologia Agroalimentàries (IRTA)",
-      "scope": "Departaments i sector públic de la Generalitat de Catalunya",
-      "expedient": "2026090",
-      "cpv": "71310000-4",
-      "amount": 72000,
-      "date": "2026-11-20T12:02:00.000",
-      "status": "licitacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/e2fcffaf-eb80-480b-8654-f9a8cb6ce1a6/300945309"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/e2fcffaf-eb80-480b-8654-f9a8cb6ce1a6/300945309"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "licitacio"
-      ],
-      "alerts": {
-        "count": 1,
-        "latest_short": "Licitació oberta",
-        "recent_short": [
-          "Licitació oberta"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e2fcffaf-eb80-480b-8654-f9a8cb6ce1a6/300945309"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e2fcffaf-eb80-480b-8654-f9a8cb6ce1a6/300945309"
-        }
-      },
-      "programmed": {
-        "matched": true,
-        "title": "Direccio obra direccio execució i coordinació de seguretat i salut de les obress de la fase 2 de l'àrea de farmàcia",
-        "amount": null,
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e2fcffaf-eb80-480b-8654-f9a8cb6ce1a6/300945309"
-        }
-      },
-      "incumbent": null
-    },
-    {
       "title": "Manteniment del Sistema de Gestió Acadèmica i Formació del 01-01-2027 al 31-07-2027",
       "organ": "THINKUPC, S.L.",
       "scope": "Universitats",
@@ -59006,7 +59005,7 @@
         "licitacio"
       ],
       "alerts": {
-        "count": 4,
+        "count": 2,
         "latest_short": "Licitació oberta",
         "recent_short": [
           "Licitació oberta"
@@ -59120,98 +59119,6 @@
         "amount": null,
         "url": {
           "url": "https://contractaciopublica.cat/ca/detall-publicacio/b1947634-759a-4344-9443-072f780d9de8/300943827"
-        }
-      },
-      "incumbent": null
-    },
-    {
-      "title": "Redacció projecte sostre Antonio Machado",
-      "organ": "Companyia d'Aigües de Vilanova i la Geltrú, SAM",
-      "scope": "Entitats de l'administració local",
-      "expedient": "2026/14",
-      "cpv": "71240000-2",
-      "amount": 189976,
-      "date": "2026-11-20T10:22:00.000",
-      "status": "adjudicacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/e1c13db4-cc61-4fc5-80a5-e42ddae0cc39/300945204"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/e1c13db4-cc61-4fc5-80a5-e42ddae0cc39/300945204"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "adjudicacio"
-      ],
-      "alerts": {
-        "count": 1,
-        "latest_short": "Adjudicació publicada",
-        "recent_short": [
-          "Adjudicació publicada"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e1c13db4-cc61-4fc5-80a5-e42ddae0cc39/300945204"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e1c13db4-cc61-4fc5-80a5-e42ddae0cc39/300945204"
-        }
-      },
-      "programmed": {
-        "matched": true,
-        "title": "Servei de redaccío de projecte per rehabilitació ITE's",
-        "amount": null,
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/e1c13db4-cc61-4fc5-80a5-e42ddae0cc39/300945204"
-        }
-      },
-      "incumbent": null
-    },
-    {
-      "title": "Redacció projecte Adarró",
-      "organ": "Companyia d'Aigües de Vilanova i la Geltrú, SAM",
-      "scope": "Entitats de l'administració local",
-      "expedient": "2026/09",
-      "cpv": "71240000-2",
-      "amount": 3675,
-      "date": "2026-11-20T10:22:00.000",
-      "status": "adjudicacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/caf8dcc7-d74c-47f7-8ec2-a73f8fe5b852/300943868"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/caf8dcc7-d74c-47f7-8ec2-a73f8fe5b852/300943868"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "adjudicacio"
-      ],
-      "alerts": {
-        "count": 1,
-        "latest_short": "Adjudicació publicada",
-        "recent_short": [
-          "Adjudicació publicada"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/caf8dcc7-d74c-47f7-8ec2-a73f8fe5b852/300943868"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/caf8dcc7-d74c-47f7-8ec2-a73f8fe5b852/300943868"
-        }
-      },
-      "programmed": {
-        "matched": true,
-        "title": "Servei de redacció de projecte per rehabilitació finca Avda. Portal de l'Angel 7, 1r 2a",
-        "amount": null,
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/caf8dcc7-d74c-47f7-8ec2-a73f8fe5b852/300943868"
         }
       },
       "incumbent": null
@@ -60415,52 +60322,6 @@
       },
       "programmed": {
         "matched": false
-      },
-      "incumbent": null
-    },
-    {
-      "title": "Obra d'ampliació, millora i reparació de voreres urbanes al carrer Torregassa, segons es recull al projecte",
-      "organ": "Ajuntament de l'Ametlla del Vallès",
-      "scope": "Entitats de l'administració local",
-      "expedient": "5058/2026",
-      "cpv": "45200000-9",
-      "amount": 8267103,
-      "date": "2026-11-20T08:08:00.000",
-      "status": "licitacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/da730cfc-ba3a-489d-923c-a0a87d81287d/300944899"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/da730cfc-ba3a-489d-923c-a0a87d81287d/300944899"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "licitacio"
-      ],
-      "alerts": {
-        "count": 1,
-        "latest_short": "Licitació oberta",
-        "recent_short": [
-          "Licitació oberta"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/da730cfc-ba3a-489d-923c-a0a87d81287d/300944899"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/da730cfc-ba3a-489d-923c-a0a87d81287d/300944899"
-        }
-      },
-      "programmed": {
-        "matched": true,
-        "title": "Serveis de comunicació per al suport al projecte d'ampliació del museu",
-        "amount": null,
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/da730cfc-ba3a-489d-923c-a0a87d81287d/300944899"
-        }
       },
       "incumbent": null
     },
@@ -63847,52 +63708,6 @@
         "amount": null,
         "url": {
           "url": "https://contractaciopublica.cat/ca/detall-publicacio/04effff2-3219-4adb-884a-c98e5b832dae/300948061"
-        }
-      },
-      "incumbent": null
-    },
-    {
-      "title": "Adhesió de l'Ajuntament de Tortosa a l'acord marc de subministrament d'uniformitat de Policia Local i vestuari de la brigada municipal i d'altre personal amb destinació a les entitats locals de Catalunya (exp.2023.08) i realització d'una contractació basada en l'àmbit del lot 1",
-      "organ": "Ajuntament de Tortosa",
-      "scope": "Entitats de l'administració local",
-      "expedient": "2026-POL-C0203-000001",
-      "cpv": "35811200-4",
-      "amount": 35935,
-      "date": "2026-11-16T00:00:00.000",
-      "status": "licitacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/c9e4ed15-d942-49d7-8ea8-60c8c8bfa7e4/300945257"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/c9e4ed15-d942-49d7-8ea8-60c8c8bfa7e4/300945257"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "licitacio"
-      ],
-      "alerts": {
-        "count": 2,
-        "latest_short": "Actualització expedient",
-        "recent_short": [
-          "Actualització expedient"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/c9e4ed15-d942-49d7-8ea8-60c8c8bfa7e4/300945257"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/c9e4ed15-d942-49d7-8ea8-60c8c8bfa7e4/300945257"
-        }
-      },
-      "programmed": {
-        "matched": true,
-        "title": "Acord Marc de Selecció de Personal per IL3-UB",
-        "amount": null,
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/c9e4ed15-d942-49d7-8ea8-60c8c8bfa7e4/300945257"
         }
       },
       "incumbent": null
@@ -81500,6 +81315,52 @@
       "incumbent": null
     },
     {
+      "title": "L'objecte és la contractació del servei de conservació i manteniment de les instal·lacions de l'enllumenat públic de Vila-sacra, així com el servei contractació del servei de conservació i manteniment de les instal·lacions de l'enllumenat públic de Vila-sacra, així com el servei d’instal.lació , connexió, desconnexió, muntatge, desmuntatge i manteniment de l’enllumenat de Nadal del municipi de Vila-sacra. Així com totes aquelles actuacions complementàries que siguin necessàries per al correcte desenvolupament i compliment de l’objecte del contracte, d’acord amb les característiques que es detallen a continuació.",
+      "organ": "Ajuntament de Vila-sacra",
+      "scope": "Entitats de l'administració local",
+      "expedient": "737/2026",
+      "cpv": "50232100-1||34991000-0",
+      "amount": 108000,
+      "date": "2026-10-28T13:10:00.000",
+      "status": "formalitzacio",
+      "url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/871b14f6-3c17-4317-8754-97a41978dfba/300942009"
+      },
+      "follow_url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/871b14f6-3c17-4317-8754-97a41978dfba/300942009"
+      },
+      "priority": "Seguiment",
+      "tags": [
+        "formalitzacio"
+      ],
+      "alerts": {
+        "count": 1,
+        "latest_short": "Contracte formalitzat",
+        "recent_short": [
+          "Contracte formalitzat"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/871b14f6-3c17-4317-8754-97a41978dfba/300942009"
+        }
+      },
+      "signals": {
+        "count": 0,
+        "labels": [],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/871b14f6-3c17-4317-8754-97a41978dfba/300942009"
+        }
+      },
+      "programmed": {
+        "matched": true,
+        "title": "Manteniment instal·lacions Illa A",
+        "amount": null,
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/871b14f6-3c17-4317-8754-97a41978dfba/300942009"
+        }
+      },
+      "incumbent": null
+    },
+    {
       "title": "L’objecte del present contracte és Acord marc de serveis de laboratori extern acreditat per a la realització i gestió d'assajos específics (incloent assajos microbiològics i detecció de legionel·la) que queden fora de l'abast habitual del laboratori del Consorci Besòs Tordera, ja sigui per manca d'equipament específic, baixa demanda o incapacitat temporal per assumir-los. Inclou assajos no rutinaris, suport per a assajos habituals, assajos de control de planta PIGS i campanyes analítiques d'I+D. La finalitat principal d'aquesta actuació és cobrir la necessitat de contractar els serveis d’un laboratori extern acreditat per a la gestió d’assajos específics que queden fora de l’abast habitual del laboratori del Consorci Besòs Tordera o que aquest no pot assumir directament.",
       "organ": "Consorci Besòs Tordera",
       "scope": "Entitats de l'administració local",
@@ -92396,52 +92257,6 @@
       "incumbent": null
     },
     {
-      "title": "Subscripció de llicències i serveis SAP per a l'Hospital Clínic de Barcelona",
-      "organ": "Consorci Hospital Clínic de Barcelona (HCB)",
-      "scope": "Departaments i sector públic de la Generalitat de Catalunya",
-      "expedient": "2026-131",
-      "cpv": "48000000-8",
-      "amount": 4245925,
-      "date": "2026-10-19T12:56:00.000",
-      "status": "adjudicacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/dc892ca9-ed42-4187-8b0a-9da1fd5667c1/300945548"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/dc892ca9-ed42-4187-8b0a-9da1fd5667c1/300945548"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "adjudicacio"
-      ],
-      "alerts": {
-        "count": 1,
-        "latest_short": "Adjudicació publicada",
-        "recent_short": [
-          "Adjudicació publicada"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/dc892ca9-ed42-4187-8b0a-9da1fd5667c1/300945548"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/dc892ca9-ed42-4187-8b0a-9da1fd5667c1/300945548"
-        }
-      },
-      "programmed": {
-        "matched": true,
-        "title": "PRESTACIÓ DE SERVEIS EN CLOUD PER A L’HOSPITAL CLÍNIC DE BARCELONA",
-        "amount": null,
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/dc892ca9-ed42-4187-8b0a-9da1fd5667c1/300945548"
-        }
-      },
-      "incumbent": null
-    },
-    {
       "title": "Servei d'Assessorament en matèria migratòria 'info-migració'",
       "organ": "Departament de Drets Socials i Inclusió",
       "scope": "Departaments i sector públic de la Generalitat de Catalunya",
@@ -96561,32 +96376,32 @@
       "cpv": "90919300-5",
       "amount": 1057089,
       "date": "2026-10-14T12:12:00.000",
-      "status": "adjudicacio",
+      "status": "formalitzacio",
       "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/fb13470b-b5c0-4e46-9212-944b3619958f/300950030"
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/fb13470b-b5c0-4e46-9212-944b3619958f/300951653"
       },
       "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/fb13470b-b5c0-4e46-9212-944b3619958f/300950030"
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/fb13470b-b5c0-4e46-9212-944b3619958f/300951653"
       },
       "priority": "Seguiment",
       "tags": [
-        "adjudicacio"
+        "formalitzacio"
       ],
       "alerts": {
         "count": 1,
-        "latest_short": "Adjudicació publicada",
+        "latest_short": "Contracte formalitzat",
         "recent_short": [
-          "Adjudicació publicada"
+          "Contracte formalitzat"
         ],
         "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/fb13470b-b5c0-4e46-9212-944b3619958f/300950030"
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/fb13470b-b5c0-4e46-9212-944b3619958f/300951653"
         }
       },
       "signals": {
         "count": 0,
         "labels": [],
         "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/fb13470b-b5c0-4e46-9212-944b3619958f/300950030"
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/fb13470b-b5c0-4e46-9212-944b3619958f/300951653"
         }
       },
       "programmed": {
@@ -96594,7 +96409,7 @@
         "title": "Neteja de les instal·lacions de l'IPHES",
         "amount": null,
         "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/fb13470b-b5c0-4e46-9212-944b3619958f/300950030"
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/fb13470b-b5c0-4e46-9212-944b3619958f/300951653"
         }
       },
       "incumbent": null
@@ -112954,6 +112769,47 @@
       "incumbent": null
     },
     {
+      "title": "Repartiment de títols socials de l’AMB",
+      "organ": "Àrea Metropolitana de Barcelona",
+      "scope": "Entitats de l'administració local",
+      "expedient": "903249/26",
+      "cpv": "64112000-4||79823000-9",
+      "amount": 147762011,
+      "date": "2026-09-28T04:12:00.000",
+      "status": "avaluacio",
+      "url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/480d2a08-4fca-41bc-9bbe-022ea6ece9c8/300953044"
+      },
+      "follow_url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/480d2a08-4fca-41bc-9bbe-022ea6ece9c8/300953044"
+      },
+      "priority": "Seguiment",
+      "tags": [
+        "avaluacio"
+      ],
+      "alerts": {
+        "count": 4,
+        "latest_short": "En avaluació",
+        "recent_short": [
+          "En avaluació"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/480d2a08-4fca-41bc-9bbe-022ea6ece9c8/300953044"
+        }
+      },
+      "signals": {
+        "count": 0,
+        "labels": [],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/480d2a08-4fca-41bc-9bbe-022ea6ece9c8/300953044"
+        }
+      },
+      "programmed": {
+        "matched": false
+      },
+      "incumbent": null
+    },
+    {
       "title": "INSTAL·LACIÓ D'UNA MALLA PROVISIONAL A LA COBERTA DEL FANAL DE LESU",
       "organ": "Aeroports Públics de Catalunya, SLU",
       "scope": "Departaments i sector públic de la Generalitat de Catalunya",
@@ -115573,6 +115429,47 @@
         "labels": [],
         "url": {
           "url": "https://contractaciopublica.cat/ca/detall-publicacio/47a821c9-0e2d-4be0-8c4d-43e04485eee9/300952888"
+        }
+      },
+      "programmed": {
+        "matched": false
+      },
+      "incumbent": null
+    },
+    {
+      "title": "Contracte tallers i xerrades assistència al grup de criança",
+      "organ": "Ajuntament del Bruc",
+      "scope": "Entitats de l'administració local",
+      "expedient": "1431‐0001/2026",
+      "cpv": "85311300-5",
+      "amount": 267603,
+      "date": "2026-09-25T00:00:00.000",
+      "status": "licitacio",
+      "url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/4c91568b-af04-4c2b-9783-8530ebec315c/300953952"
+      },
+      "follow_url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/4c91568b-af04-4c2b-9783-8530ebec315c/300953952"
+      },
+      "priority": "Seguiment",
+      "tags": [
+        "licitacio"
+      ],
+      "alerts": {
+        "count": 12,
+        "latest_short": "Actualització expedient",
+        "recent_short": [
+          "Actualització expedient"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/4c91568b-af04-4c2b-9783-8530ebec315c/300953952"
+        }
+      },
+      "signals": {
+        "count": 0,
+        "labels": [],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/4c91568b-af04-4c2b-9783-8530ebec315c/300953952"
         }
       },
       "programmed": {
@@ -133110,52 +133007,6 @@
         "title": "Sense títol",
         "amount": null,
         "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json/300932546"
-      },
-      "incumbent": null
-    },
-    {
-      "title": "Assistència tècnica de redacció del projecte bàsic i d’execució de climatització dels menjadors dels diferents centres escolars de titularitat municipal de l’Hospitalet de Llobregat i la corresponent direcció facultativa i executiva. El contracte inclou també la part de reforma i rehabilitació i la seva direcció facultativa i executiva que s’escaigui, necessària per al bon funcionament del conjunt d’instal·lacions de cadascun dels edificis.",
-      "organ": "Ajuntament de l'Hospitalet de Llobregat",
-      "scope": "Entitats de l'administració local",
-      "expedient": "AJT/153223/2026",
-      "cpv": "71000000-8",
-      "amount": 18663414,
-      "date": "2026-09-15T19:02:00.000",
-      "status": "adjudicacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/ca77998a-b911-43a3-ae23-d06c1fe614f5/300945801"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/ca77998a-b911-43a3-ae23-d06c1fe614f5/300945801"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "adjudicacio"
-      ],
-      "alerts": {
-        "count": 1,
-        "latest_short": "Adjudicació publicada",
-        "recent_short": [
-          "Adjudicació publicada"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/ca77998a-b911-43a3-ae23-d06c1fe614f5/300945801"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/ca77998a-b911-43a3-ae23-d06c1fe614f5/300945801"
-        }
-      },
-      "programmed": {
-        "matched": true,
-        "title": "Servei de redaccío de projecte per rehabilitació ITE's",
-        "amount": null,
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/ca77998a-b911-43a3-ae23-d06c1fe614f5/300945801"
-        }
       },
       "incumbent": null
     },
@@ -162344,6 +162195,52 @@
       "incumbent": null
     },
     {
+      "title": "L’objecte d’aquest document és la definició de les obres de renovació de renovació de la xarxa de sanejament als carrers que conformen l’àmbit definit en la memòria. Aquestes obres són: - Demolició i/o desviament de totes les unitats preexistents no adequades a les noves determinacions. - Esplanació, moviment de terres i formació de rases. - Xarxa de sanejament, amb les xarxes provisionals per mantenir el funcionament durant les obres. - Reposició de paviments, acabats i neteja final. L’àmbit d’actuació de la substitució de la xarxa de sanejament correspon al nucli urbà de Belltall, dins del terme municipal de Passanant i Belltall. L’execució de les obres previstes, en la mesura del possible i sempre que es pugui coordinar amb l’execució dels treballs de l’àmbit i per tal de que els diferents trams entrin en servei el més aviat possible, s’executaran començant per les cotes inferiors cap a cotes superiors.",
+      "organ": "Ajuntament de Passanant i Belltall",
+      "scope": "Entitats de l'administració local",
+      "expedient": "4310160009-2026-0000225",
+      "cpv": "45231300-8||45110000-1||45112000-5||45112100-6",
+      "amount": 525414,
+      "date": "2026-08-20T19:02:00.000",
+      "status": "formalitzacio",
+      "url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/b4e32963-e4a8-4c80-8028-36cb4a5fd43d/300954657"
+      },
+      "follow_url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/b4e32963-e4a8-4c80-8028-36cb4a5fd43d/300954657"
+      },
+      "priority": "Seguiment",
+      "tags": [
+        "formalitzacio"
+      ],
+      "alerts": {
+        "count": 1,
+        "latest_short": "Contracte formalitzat",
+        "recent_short": [
+          "Contracte formalitzat"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/b4e32963-e4a8-4c80-8028-36cb4a5fd43d/300954657"
+        }
+      },
+      "signals": {
+        "count": 0,
+        "labels": [],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/b4e32963-e4a8-4c80-8028-36cb4a5fd43d/300954657"
+        }
+      },
+      "programmed": {
+        "matched": true,
+        "title": "Servei de neteja de la xarxa de sanejament de l'Hospital de Bellvitge",
+        "amount": null,
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/b4e32963-e4a8-4c80-8028-36cb4a5fd43d/300954657"
+        }
+      },
+      "incumbent": null
+    },
+    {
       "title": "L’objecte del present contracte és la prestació dels serveis de personal de consergeria als següents equipaments municipals: -Mas Cantí. -Casa Bastinos. -Equipaments esportius municipals: Pavelló 1, Pavelló 2 i Camp de Futbol municipal on el servei inclourà també les tasques de neteja bàsica posterior a partits i entrenaments, per garantir unes condicions òptimes d’higiene i ús continuat de les instal·lacions.",
       "organ": "Ajuntament de Sant Fost de Campsentelles",
       "scope": "Entitats de l'administració local",
@@ -174680,6 +174577,47 @@
       "incumbent": null
     },
     {
+      "title": "Contracte Orquestra Cimarrón per a la Festa Major 2026",
+      "organ": "Ajuntament del Bruc",
+      "scope": "Entitats de l'administració local",
+      "expedient": "154/2026",
+      "cpv": "92312140-4",
+      "amount": 8800,
+      "date": "2026-08-03T00:00:00.000",
+      "status": "licitacio",
+      "url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/4c91568b-af04-4c2b-9783-8530ebec315c/300953952"
+      },
+      "follow_url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/4c91568b-af04-4c2b-9783-8530ebec315c/300953952"
+      },
+      "priority": "Seguiment",
+      "tags": [
+        "licitacio"
+      ],
+      "alerts": {
+        "count": 1,
+        "latest_short": "Actualització expedient",
+        "recent_short": [
+          "Actualització expedient"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/4c91568b-af04-4c2b-9783-8530ebec315c/300953952"
+        }
+      },
+      "signals": {
+        "count": 0,
+        "labels": [],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/4c91568b-af04-4c2b-9783-8530ebec315c/300953952"
+        }
+      },
+      "programmed": {
+        "matched": false
+      },
+      "incumbent": null
+    },
+    {
       "title": "MESURES URGENTS PEL PAS A CLOUD DE LES APLICAICONS DE GESTIÓ D’ABONATS",
       "organ": "Companyia d'Aigües de Vilanova i la Geltrú, SAM",
       "scope": "Entitats de l'administració local",
@@ -179596,6 +179534,47 @@
         "url": {
           "url": "https://contractaciopublica.cat/ca/detall-publicacio/b4941203-36a7-4fef-bca3-64614b80a38a/300941652"
         }
+      },
+      "incumbent": null
+    },
+    {
+      "title": "Contracte campanya activació comerç essencial al Bruc",
+      "organ": "Ajuntament del Bruc",
+      "scope": "Entitats de l'administració local",
+      "expedient": "140/2026",
+      "cpv": "79411100-9",
+      "amount": 5090,
+      "date": "2026-07-30T00:00:00.000",
+      "status": "licitacio",
+      "url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/4c91568b-af04-4c2b-9783-8530ebec315c/300953952"
+      },
+      "follow_url": {
+        "url": "https://contractaciopublica.cat/ca/detall-publicacio/4c91568b-af04-4c2b-9783-8530ebec315c/300953952"
+      },
+      "priority": "Seguiment",
+      "tags": [
+        "licitacio"
+      ],
+      "alerts": {
+        "count": 1,
+        "latest_short": "Actualització expedient",
+        "recent_short": [
+          "Actualització expedient"
+        ],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/4c91568b-af04-4c2b-9783-8530ebec315c/300953952"
+        }
+      },
+      "signals": {
+        "count": 0,
+        "labels": [],
+        "url": {
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/4c91568b-af04-4c2b-9783-8530ebec315c/300953952"
+        }
+      },
+      "programmed": {
+        "matched": false
       },
       "incumbent": null
     },
@@ -283749,52 +283728,6 @@
       },
       "programmed": {
         "matched": false
-      },
-      "incumbent": null
-    },
-    {
-      "title": "Contracte pels treballs d'instal·lació de la xarxa d'escomesa d'aigua a EFAUSA",
-      "organ": "Ajuntament del Bruc",
-      "scope": "Entitats de l'administració local",
-      "expedient": "1431‐0001/2026",
-      "cpv": "45232150-8",
-      "amount": 277215,
-      "date": "2026-06-03T00:00:00.000",
-      "status": "licitacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/2c05ceb1-a75c-44bf-8c4f-519eb8997d61/300953535"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/2c05ceb1-a75c-44bf-8c4f-519eb8997d61/300953535"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "licitacio"
-      ],
-      "alerts": {
-        "count": 7,
-        "latest_short": "Actualització expedient",
-        "recent_short": [
-          "Actualització expedient"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/2c05ceb1-a75c-44bf-8c4f-519eb8997d61/300953535"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/2c05ceb1-a75c-44bf-8c4f-519eb8997d61/300953535"
-        }
-      },
-      "programmed": {
-        "matched": true,
-        "title": "Subministrament i instal·lació de sistema de megafonia",
-        "amount": null,
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/2c05ceb1-a75c-44bf-8c4f-519eb8997d61/300953535"
-        }
       },
       "incumbent": null
     },
