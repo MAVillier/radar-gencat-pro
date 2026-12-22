@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T18:53:18.834Z",
+    "generated_at": "2026-12-22T01:21:53.976Z",
     "snapshot_scope": "Tot 2026 · PSCP · CTTI + SEM + TMB/FMB + resta",
-    "items": 12633,
+    "items": 12632,
     "sources": [
       "PSCP publicacions",
       "PSCP execució",
@@ -32229,47 +32229,6 @@
         "labels": [],
         "url": {
           "url": "https://contractaciopublica.cat/ca/detall-publicacio/282849ec-15cc-47b2-b748-c6e45a47157d/300920412"
-        }
-      },
-      "programmed": {
-        "matched": false
-      },
-      "incumbent": null
-    },
-    {
-      "title": "Direcció de les obres descrites al text refós del Projecte d'intervenció de recuperació del pont de Riudevilla de Riudellots de la Selva.",
-      "organ": "Ajuntament de Riudellots de la Selva",
-      "scope": "Entitats de l'administració local",
-      "expedient": "X2026000906",
-      "cpv": "71240000-2",
-      "amount": 3750,
-      "date": "2026-12-17T00:00:00.000",
-      "status": "licitacio",
-      "url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/ea846326-6d80-4b82-9c3a-016676db3101/300975288"
-      },
-      "follow_url": {
-        "url": "https://contractaciopublica.cat/ca/detall-publicacio/ea846326-6d80-4b82-9c3a-016676db3101/300975288"
-      },
-      "priority": "Seguiment",
-      "tags": [
-        "licitacio"
-      ],
-      "alerts": {
-        "count": 1,
-        "latest_short": "Actualització expedient",
-        "recent_short": [
-          "Actualització expedient"
-        ],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/ea846326-6d80-4b82-9c3a-016676db3101/300975288"
-        }
-      },
-      "signals": {
-        "count": 0,
-        "labels": [],
-        "url": {
-          "url": "https://contractaciopublica.cat/ca/detall-publicacio/ea846326-6d80-4b82-9c3a-016676db3101/300975288"
         }
       },
       "programmed": {
@@ -179585,7 +179544,7 @@
         "adjudicacio"
       ],
       "alerts": {
-        "count": 16,
+        "count": 17,
         "latest_short": "Adjudicació publicada",
         "recent_short": [
           "Adjudicació publicada"
